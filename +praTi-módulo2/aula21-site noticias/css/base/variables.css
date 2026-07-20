@@ -1,0 +1,12 @@
+:root{
+    --cor-destaque:rgb(187, 40, 40);
+    --cor-texto:black;
+    --cor-suave:#434242;
+    --cor-fundo: #f4f1e8;
+    --cor-card:#ffffff;
+
+    --fonte-corpo:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    --fonte-ui:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+    --raio:8px;
+}

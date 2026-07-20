@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>posicionamento</title>
+    <style>
+        body{
+            height: 100vh;
+        }
+        div{
+            border: 2px solid palevioletred;
+        }
+        div.estatico{
+            border: 1px solid blueviolet;
+        }
+        div.relative{
+            position: relative;
+            top: 20px;
+            left: 30px;
+            border: 1px solid purple;
+            background-color: rgb(203, 190, 215);
+        }
+        div.container{
+            position: relative;
+        }
+        div.absoluto{
+            position: absolute;
+            top: 50px;
+            right: 5px;
+            left: 70px;
+            background-color: aquamarine;
+        }
+        div.fixa{
+          position: fixed;
+          top: 0;
+          right: 0;  
+        }
+        div.sticky{
+           position:sticky; 
+           top: 50px;
+           left: 0;
+           margin: 0;
+           background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <div class="estatico">
+        <h1>Estático</h1>
+    </div>
+     <div class="relative">
+        <h1>Relative</h1>
+    </div>
+     <div class="container">
+        <div class="absoluto">Absoluto</div>>
+    </div>
+     <div class="fixa">
+        <h1>Fixa</h1>
+    </div>
+     <div class="sticky=">
+        <h1>Sticky</h1>
+    </div>
+    <p>
+        aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+    </p>
+    
+</body>
+</html>

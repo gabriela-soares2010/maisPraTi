@@ -1,0 +1,60 @@
+.cabecalho{
+   
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 4px solid rgb(187, 40, 40);
+    background-color: var(--cor-fundo);
+
+    position: sticky;
+    top: 0;
+}
+
+.logo{
+    font-size: 26px;
+    font-weight: bold;
+    color: var(--cor-texto);
+    text-decoration: none;
+    padding: 3px;
+}
+
+.navegacao{
+    display: flex;
+    gap: 20px;
+}
+.navegacao a{
+    font-family: var(--fonte-ui);
+    font-size: 17px;
+    color: var(--cor-texto);
+    text-decoration: none;
+    padding: 3px;
+}
+.navegacao a:hover{
+    color: var(--cor-destaque);
+}
+.rodape{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    background-color: var(--cor-texto);
+    color: #ffffff;
+    padding: 32px;
+    border-radius: var(--raio);
+    margin-bottom: 24px;
+    font-family: var(--fonte-ui);
+    font-size: 15px;
+}
+.rodape h4{
+    margin-bottom: 10px;
+}
+.rodape a{
+    display: block;
+    color:#ccc;
+    text-decoration: none;
+    margin-bottom: 6px;
+}
+
+.lateral{
+    position: static;
+}

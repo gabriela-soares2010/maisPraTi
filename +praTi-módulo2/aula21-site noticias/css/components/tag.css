@@ -1,0 +1,12 @@
+.categoria{
+    display: inline-block;
+    background-color: var(--cor-destaque);
+    color: #ffffff;
+    font-family: var(--fonte-ui);
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-weight: bold;
+}

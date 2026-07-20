@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            background-color: beige;
+            color: black;
+        }
+        body{
+            margin: 0;
+            padding: 20px;
+        }
+
+    .demo-section{
+        margin-bottom: 40px;
+    }
+    .demo-section h2.content{
+        color: brown;
+        border: 2px solid black;
+        height: 50px;
+        width: 120px;
+        padding: 10px;
+        margin-left: 280px;
+    }
+
+    .demo-section h2.units{
+        border: 1px solid brown;
+        width: 250px;
+        height:50px;
+        padding: 10px;
+        margin-left: 220px;
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+    }
+
+    .product-card{
+        border: 2px solid brown;
+        width: 250px;
+        padding: 20px;
+        border-radius: 6px;
+        background-color: beige;
+        display: flex;
+        flex-direction: column;
+        margin: 0 auto;
+
+    }
+    .product-card img{
+        width: 200px;
+        height: auto;
+        margin-bottom: 10px;
+        display: block;
+    }
+    .product-card .product-price{
+        color: brown;
+        font-weight: bold;
+    }
+    .product-card .product-name{
+        color: black;
+        font-weight:500;
+    }
+    .product-card .buy{
+        color: brown;
+        font-weight: bold;
+    }
+
+</style>
+</head>
+
+<body>
+    <section
+    class="demo-section">
+        <h2
+        class="content">Conteúdo</h2>
+        <h2
+        class="units">Unidades de medida</h2>
+    </section>
+    <section>
+        <div
+        class="product-card">
+            <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxQREhUSEhIWFRUVFxYWFRITEhUWEBMSFRUYGBgVFRsaHSggGBolGxMVIjEhMSkrLi4uGB8zODMtQygtLi0BCgoKDg0OGxAQGzUlHyUrLS0tNSsrLS0tKy0tLSstLS0tLS0rLS0tLS0tLS0rLS0tLS0tLS0tLS0tKy0tLS0tLf/AABEIAQMAwgMBIgACEQEDEQH/xAAcAAEAAgMBAQEAAAAAAAAAAAAABgcDBAUCAQj/xABJEAACAQICBgYFCQQGCwAAAAAAAQIDEQQhBQYSMUFRIjJhcYGRBxNCUqEUFyNikrHB0fAzVHKTFRZkgqLSQ1VjZYOjssLD4fH/xAAZAQEBAQEBAQAAAAAAAAAAAAAAAQIDBAX/xAAhEQEAAgEFAQEBAQEAAAAAAAAAAQIRAxITMVFBIQRxMv/aAAwDAQACEQMRAD8AvEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA1cfjVSSb4uyA2gaeAxe2rXu7vPs3r4G4SJyAAKAB8bAw43GQpR2puy+LfYeqFdSipWcbq9pZSV+fIjNJvEVXXn1U/oYPckn12ud1u5+B1lVdrWb5rjbicp1PzLW11QcqlXtlCTX1XnbzzOTrTrNVwkIyhCk221sznNTa5wSWfC7vlfwM0/oracfW40rTOISsEc1V1upY2O71dRJN05Phzi+PdvRIzuxas1nEgADIAAAAAAAAAAAAAEa09idqpsxlHo5OEt1991lbivI6enNM0sLGLqSs5y2IK13Kdr7uRyac1USb2Zrg2k/IxefjVY+s2gKlpNNJZp2TTVmrZW7UyREbpUNlqdJWkt8bu048s9z5f+7nZwmPjNZb1vi1acX2olJ+EtsGNV48z0qi5o6MvRixcHKE4re4yS72j7KslvZz8bpiMN2b4JZtvkkSZiFiHKoOySXBJLuSPGl9MwwlF16zeysoxXWnOztGPblv4GDF6Qp4aClW69rqimvWd8/ciVfrfrasVLZldtP6NU+pTe60V7WTs29/Yc61mXSIe9N60PFSvXfPYoxnKNGmuCdmtuX1n4WIjS07Lbz2rxuoxlKUmlnaPSu7Zs9Yii4u7j2uPu34x+r92583tYay2XJXzSSs3bvtuR1xDpW01/YeMFpVzhl18pNcLp3l+PmTrVvXyphobELVIOzUZ3eyr57LTuu7cV9UpQU/oo7LnvV29/BX3I39A6De3ONbZlT2eilLpXbVn2WVxh15sxi0L11U10pY1bLXq6jbUYOW0p237Ltv39HfkSdM/NThVw2IVKnCpaUk6c82s7Z3W7Zd32WJHS1+xOBrSo1Krmmk4yn0lZpdVtcGnkHK2lW0xsleYKpp+kTE09ipNUp06ji7STg4xk11eL35ZNXtmTrR2t2DrQc1iIRt1lUlGDj33duK3Nhzto2r+9/47gPkZJq6d0801uaPocgAAAAAAAFHennSEniqNFPo06O3b61Sck35U0Q3QOueJwslabnHjGTun47/EkPpoltaRn9WFKP8Ah2v/ACFdTRMZd46Xzq3r3QxFoyl6ub9mWV/4Xx3kvVSM7N58pJ2ku5rM/LNGu493LgSbQ2u2Iw9lGo2vcn0o+D3r4mZp4k1foW0vfUlyqR6X2o2+4j+N1qhSqSpqmpuGUpQrNQUvd6XEqzSPpJxVSOzGUad97hnJrsbyXkyM1NKVJ5J2Xe/PPN94rX02rjxWv1KN9uml/wAdv7o/iR3SPpLtdUIqN8rwi1Jrk5Sbl5NFdKjfOcvNniVdLKC8eBrEGG/pPTFWs25Oyedr5t83zfaNE0k3dcN8ndceqmr2f5HMpdJpN73vbyXed7ROAniJxwtJWb/aVOj0I8d7W1ld2v3dmbzPUNOpqtoKWOrycJyjRptpzey5OTXU3OLveLs7XVzfxGodWLlKolGEU5SmqyjQhBXcpN7LkopcCxtCaNhhaUaVNWUVZZu7vm3m28227XdrkG9JGtdpfJKMt37d5qW17MM0mrb7ptNS7SRMzOIZzKGThGE5OCha9o3UpNpcevbnzyflYmrGpNStR9bWmqUp7oKhZxj9faltbW7Lo2s99yP+jjVqWKq/KKi+jpyVk7dOas0nmnZXT3NNbSLfxuLhh6UpyajCmrt5JLglyV3ZcjVp+QkyrTWjRlXBRV6vrdt2jGltKeynm2pbSVrrfNXztusR9V6WLlGlPDVaslnb1E1JR4tSg5Zbs9xu6Q0zPF1pVJJ9J2jH3YLqwSu7dqTttN23lj6k6CVCn62cbVJpN3i04xtlGz3PnknnY11BlAsdXoVKLoVVOlFxSSacJLZ6uypJNtWXA5uiND0ae3s1JVFL3rK2++7fe/HkWfrtpn1cFRi/pKi32zhTzTkr8XZpb+N1mVlDRdNdVzjyUakrLwba+AjMrFnZ1N1sxGDrfJpxlKgm0r3cVDNpxk+rwy+HEtfRusOHr2UKsVJ+xJpT8FfPwuUj8h/21TucaT++BuLAUXFKcFUtulUtKa/hfs+Fi4W+LTmV7ApPC1atG3yfF4ikl7DqOrS8VUu7d0kdPCa9aQoftY0cTBb5Qi6VZL+G9n537GMMcfkrZBE9Ca+4bEWU70pPdt5033S4eKRK4u+a3PjwIzalq9w+gAMvzr6VrvSOJf14LyoUl+BBZxLN9KeEtja7y6UoS3rJOhSX3xZXtSiR2iWjsn1QNpUT2qJVaigZYzsbHqjzOgBq1ZOT7FwPkUZdmzMmwB8wmGlUmoQi5Sk7KMU5N8dyV8km+5F36mauRwVKzs6krOrNX6Ulnsp5Xgndq6v0n2nA9HWq/q18oqx+kf7OMo9KnHdtNSipQnk7NOzTJTrJpungqLqz7oQWzec+STaUrdZq6dkzne2fyGZnLk6+61fJKXq6Ul6+pdRs03Tjb9puktrOFou11Jlb6pavvF1VTUbQVnOSTUYRz9pRkot2drqzaObXxNbGV3KW1Uq1JZRipzaTbahBZy2YpuyzyRd2qOgoYKio2i575zS60uNm4qSjldJ7m2X/AJg6d7R+Fhh6UacEoqKslkklvfYuLfArbXjWD5TV9RCVqNKT2nZXqVFk3nFNJdJJqTUk0zqekPW14eHqKUvpai6Uk1elDe1zU+r0WrNSIHqnoyWMrRox6MErzml0YxVlZXsm81lfdfkKx9kwm/o/0Iq0vXSjenB2jdJqc+N1fclwazurMn+mNKU8LSlUm7KOSV1tSm1dRim1tSebte7secFTjRpxhCNlFJRjm9mK3R4uy8So9etbPlNfYpTvRpXUWpNxqTbzn0Xaayja6TT2uYzulIiZnEM2J0k6kp1qsltzd5O6suCjfklZK+dkjQq6Wpr/AEkftIjFaq5O834cLXMe1Bbl+fwOmXpjQ9d+ppyn71/Bnj+nlwb8mcL1luC/M8/KLZ8SZajSq709PS4Rfe2l91+wwT0pVndNpJ77b/14HG+UuWSd+ziZ6WBrS6tKo/7kredrEy3Faw7ej8Qk0m+fmWZ6PNZGqkcNKV4TuoX9ie+y7HZ5c7dpU+F0HiZNfR7PbKUV+N/gTHVnQ1SjUjVqVFtQaaVO9tpZpuTtkuVjnbVrXuWrYvXavIHihPajFvK6Ttyuj4dXy1Ua50IyxVZSs3tcVlaya+BF62hKUs7LwlJc+3+Em/pG0bKnV9fZ+rqWvLhGaSVnyukreJDHV7T5991bT+vo6cVtWGlLV6nwX/MfPv5GJ6Aj+pvt7edjobZ8cxyX9Xjq5/8AQS/U1y/+j+r6fGXhKL42vu5Zm+5fq6Pik/0y8l/U46tH+rcWs9vzj29nd5m1gNXKcZxk1KSjn6uey4StbKXRzW/LsMqkz0pP9Mk6t/VjTomMNNSStsWtkrJ5LdlfsREtY8DUx1TbqSmlFWhTiuilm873vLNq559ZL9M+qo+fxM1vev1Z06T1DJqzq9DC1lWalUaTUVOMWou6tNO11Lt5NkxxGmpW6EOlbo3TcU80nJJq6y3XRDo15Lc35/D9cj38qn73xfiJ1NSZzk4tPDk4zVatWnKrUxDcpu7cqUm92Ubud2kkoruRN9VaFPA0vVxUpSec6lrOcr5XV7WSlZdhwoY6a9r4vcZVpOp75ba+pKxoaf129ZNJVK1GVKi/Vyn0ZVGm9mDuns2kmpZXUr5FfR1Qnxq9rfqrtu1/fJNLH1H7Z8+WT9/9eYjXvEJw1ifxxKepl+tOb7YxUeNuN+82qWptFLpbTf1qiWduy3E35V+c35mOeMpx61SO/jLzJOvqS1sj7LxDVfDRd9lPvqTllfv5XM0NC4aOahTvz9Um93avE15aboL249yz8AtO0eDvwyX5k36s+mNOO5dSNKnHqp9ySS33MtFRW6Pm+78jlQ0zCT3pfFnXwePwntyqy7I7MI/G7+KEad57Sb6cdPqnySRItX9BVKslKonGms81ba7EvxM+h9O4GFvV0tl+805z83dkuwuKVRXinbti0d9P+eM5tLz6n9E4xWMM4APY8bmab0FSxcdmrt2+pUlH7sn5EQr+iXDN3hicVDsU6bXxgWEDM1ie2ovaOpVq/RJHhj8R4wov/tPi9E9t2kKvjRpv8iywTjr41y39Vp81D/f6n8iHnvPvzU/2+p/Jh+ZZQJxU8OW/quF6K/7dU/kw/M9L0WL9+q/yqe/mWKBxU8OW/qu/msj++1v5dL8h81cP36v9ilu5dXcWIBxU8OW/qu/mqh+/Yj7NHP8AwHh+iiP7/iPsUP8AIWOC8dfDlv6rSXojj/rDEfZo2/6Tz80S4aRxH2aW/wAizQOOvhy39VfL0Qf7yxH2KZjn6GU9+kcQ/wC5AtQDZXxOS3qqfmSovrY7Evu2UZKfoQwa34jEPxp/5S0gXbCb5V3Q9DuBjvniH31IL7oG9R9Fuj4+xUl31pfhYmwG2DdKM0NQNHw3YZP+KpUf3yOhQ1awkOrhaXjTi/vOsC4hN0sVHDQh1IRj/DFL7jKAVAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH//2Q==">
+            <h3
+            class="product-name">Tênis - Adidas Samba</h3>
+            <p
+            class="product-price">R$800</p>
+            <button
+            class="buy">Comprar</button>
+        </div>
+        
+    </section>
+    
+</body>
+</html>

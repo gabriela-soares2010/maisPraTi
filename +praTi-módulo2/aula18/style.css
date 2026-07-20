@@ -1,0 +1,14 @@
+.caixa{
+    background-color: rgb(129, 187, 206);
+    padding: 30px;
+    margin: 10px;
+}
+
+.container{
+    display: flex;
+    flex-direction:row;
+    background-color: rgb(236, 242, 250);
+    justify-content:space-around;
+    flex-wrap: wrap;
+
+}
